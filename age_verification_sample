@@ -1,0 +1,5 @@
+#This code will verify age to detemine whether people are allowed to enter
+age = input("What is your age ")
+If age <= 18 
+    then print("Access denied. Too young!")
+    print()
